@@ -9,6 +9,28 @@ docker pull rly0nheart/tor2tor
 ```
 
 # Usage
+```
+Basic Usage
+===========
+    tor2tor --url https://example.onion
+
+
+Other Examples
+==============
+    Configure the tor.exe binary (for Windows systems)
+    --------------------------------------------------
+    tor2tor --tor C:\\path\\to\\tor.exe
+
+
+    Run with headless Firefox
+    -------------------------
+    tor2tor --headless --url https://example.onion
+            
+            
+    Open each image on capture
+    --------------------------
+    tor2tor --open --url https://example.onion
+```
 ## Windows
 Once installed, you will need to feed the path of the tor.exe binary to the program.
 
