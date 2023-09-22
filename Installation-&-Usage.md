@@ -5,7 +5,7 @@ pip install tor2tor
 
 ## Pull Docker Image from DockerHub
 ```
-docker pull rly0nheart/tor2tor
+docker pull rly0nheart/tor2tor:master
 ```
 
 # Usage
@@ -64,7 +64,7 @@ tor2tor --url http://example.onion
 
 ## Docker Image
 ```
-docker run rly0nheart/tor2tor $PWD/tor2tor:/app/tor2tor --url http://example.com
+docker run rly0nheart/tor2tor:master $PWD/tor2tor:/app/tor2tor --url http://example.com
 ```
 
 ### Note
