@@ -1,6 +1,6 @@
-## Install from PyPi
+## Install from GitHub
 ```
-pip install tor2tor
+pip install git+https://github.com/rly0nheart/tor2tor.git
 ```
 
 ## Pull Docker Image from DockerHub
