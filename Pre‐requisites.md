@@ -14,3 +14,6 @@ Before the initial installation, make sure you have the tor package/bundle. On G
 On Windows systems you will need to download the Tor Bundle from [here](https://www.torproject.org/download/tor/) and extract it.
 
 *See [Geckodriver Setup](https://github.com/rly0nheart/tor2tor/wiki/Geckodriver-Setup) page for a step-by-step guide on setting up geckodriver .*
+
+## Note
+> Installation of the tor bundle/package won't be required for the docker image. 
