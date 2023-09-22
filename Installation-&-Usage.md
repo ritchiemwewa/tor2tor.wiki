@@ -23,6 +23,7 @@ tor2tor --tor C:\path\to\tor.exe
 > This will write the tor binary path to the program's data.json file.
 >> This command is a once off.
 
+
 To start scraping, just call tor2tor again and pass the target onion url to the `-u/--url` argument:
 ```
 tor2tor --url http://example.onion
@@ -33,16 +34,19 @@ tor2tor --url http://example.onion
 ### Note
 > You will not need to call tor2tor with the `-t/--tor` argument on first run.
 
+
 This assumes you alredy installed the tor package as previously mentioned in `Installation`, you can proceed to call tor2tor with `-u/--url` and pass the desired onion url:
 ```
 tor2tor --url http://example.onion
 ```
-or Docker Image
+
+## Docker Image
 ```
 docker run tor2tor $PWD/tor2tor:/app/tor2tor --url http://example.com
 ```
 
 ### Note
 > $PWD/tor2tor:/app/tor2tor will mount the program's tor2tor directory to the local system.
+
 
 Captured screenshots will be saved in directories `C:\\Users\username\tor2tor\example.onion` (on Windows) or `/home/user/tor2tor/example.onion` (on GNU/Linux)
