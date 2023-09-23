@@ -57,14 +57,14 @@ tor2tor --url http://example.onion
 > You will not need to call tor2tor with the `-t/--tor` argument on first run.
 
 
-This assumes you alredy installed the tor package as previously mentioned in `Installation`, you can proceed to call tor2tor with `-u/--url` and pass the desired onion url:
+This assumes you already installed the tor package as previously mentioned in `Installation`, you can proceed to call tor2tor with `-u/--url` and pass the desired onion url:
 ```
 tor2tor --url http://example.onion
 ```
 
 ## Docker Image
 ```
-docker run -v $PWD/tor2tor:/app/tor2tor rly0nheart/tor2tor:master --url http://example.com
+docker run -v $PWD/tor2tor:/root/tor2tor rly0nheart/tor2tor:master --url http://example.com
 ```
 
 ### Note
