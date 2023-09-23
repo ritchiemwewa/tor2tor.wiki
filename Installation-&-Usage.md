@@ -68,7 +68,7 @@ docker run -v $PWD/tor2tor:/root/tor2tor rly0nheart/tor2tor:master --url http://
 ```
 
 ### Note
-> `-v $PWD/tor2tor:/app/tor2tor` will mount the program's tor2tor directory to the local system.
+> `-v $PWD/tor2tor:/root/tor2tor` will mount the program's tor2tor directory to the local system.
 
 
 Captured screenshots will be saved in directories `C:\\Users\username\tor2tor\example.onion` (on Windows) or `/home/user/tor2tor/example.onion` (on GNU/Linux)
