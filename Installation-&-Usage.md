@@ -64,7 +64,7 @@ tor2tor --url http://example.onion
 
 ## Docker Image
 ```
-docker run -v $PWD/tor2tor:/root/tor2tor rly0nheart/tor2tor:master --url http://example.com
+docker run -v $PWD/tor2tor:/root/tor2tor rly0nheart/tor2tor:master --url http://example.onion
 ```
 
 ### Note
