@@ -55,7 +55,7 @@ calling tor2tor with an onion url should look like this:
 ```
 docker run --tty --volume $PWD/tor2tor:/root/tor2tor tor2tor http://example.onion
 ```
-> --tty Allocates a pseudo-TTY, use it to enable the image to display colours on output
+> --tty Allocates a pseudo-TTY, use it to enable the container to display colours on output
 >> --volume $PWD/tor2tor:/root/tor2tor Will mount the tor2tor directory from the container to your host machine.
 
 ## Note
